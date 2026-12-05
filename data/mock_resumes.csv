@@ -1,0 +1,65 @@
+case_id,role,resume_text,job_description,formatting_score,expected_tier
+1,Senior Python Backend Engineer,"Jane Doe | jane@example.com | 555-123-4567
+SUMMARY
+Backend Engineer with 5 years of experience building scalable REST APIs and data pipelines.
+SKILLS
+Python, Flask, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, CI/CD, Redis, Pytest, Git
+EXPERIENCE
+Senior Software Engineer - Acme Cloud
+- Architected microservices in Python and FastAPI serving 50,000 requests per minute with 99.95% uptime.
+- Reduced PostgreSQL query latency by 42% through index tuning and Redis caching.
+- Automated CI/CD pipelines using Docker and Kubernetes on AWS, cutting deployment time by 60%.
+PROJECTS
+- Built an ETL pipeline processing 2TB of daily logs with 3x throughput improvement.
+EDUCATION
+B.S. in Computer Science","Senior Python Backend Engineer
+Required:
+- 4+ years building backend services in Python with Flask or FastAPI.
+- Experience with PostgreSQL, Redis, Docker, and Kubernetes.
+- Strong understanding of REST API design, CI/CD, and AWS cloud infrastructure.
+Preferred:
+- Experience with Pytest and microservices monitoring.",9.2,Guaranteed
+2,ML & NLP Engineer (Aliases),"Alex Kim | alex@example.com | 555-222-3333
+SKILLS
+py, ml, dl, nlp, sklearn, k8s, postgres, git, docker
+EXPERIENCE
+- Engineered machine learning models with scikit-learn achieving 91% F1 score.
+- Deployed natural language processing pipelines on k8s clusters handling 10k docs/hour.
+EDUCATION
+M.S. Data Science","Machine Learning Engineer
+Required:
+- Proficiency in Python, Machine Learning, Deep Learning, and Natural Language Processing.
+- Hands-on experience with Scikit-Learn, Docker, Kubernetes, and PostgreSQL.",8.5,Probable
+3,Frontend Engineer (Weak Bullets),"Samira Patel | samira@example.com | 555-444-5555
+SKILLS
+JavaScript, React, HTML, CSS, Git
+EXPERIENCE
+- Responsible for building UI pages for internal dashboard.
+- Worked on React components and helped with bug fixes.
+- Assisted with CSS styling updates for mobile views.
+EDUCATION
+B.A. Design","Frontend Software Engineer
+Required:
+- Strong experience with JavaScript, TypeScript, React, Next.js, Tailwind CSS, and Jest.
+- Proven track record optimizing web performance and accessibility.",8.0,Borderline
+4,Strong Candidate Poor Formatting,"Chris Lee | chris@example.com | 555-666-7777
+SKILLS
+Python, React, TypeScript, Node.js, PostgreSQL, Docker, AWS, GraphQL
+EXPERIENCE
+- Engineered full-stack GraphQL APIs reducing payload size by 35% for 100k users.
+- Spearheaded migration to TypeScript and Docker, improving release reliability by 50%.
+EDUCATION
+B.S. Software Engineering","Full Stack Engineer
+Required:
+- Python, React, TypeScript, Node.js, PostgreSQL, Docker, AWS, GraphQL.",2.0,Unlikely
+5,Mismatched Domain,"Taylor Brooks | taylor@example.com | 555-888-9999
+SUMMARY
+Retail Store Manager with 6 years of merchandising and inventory scheduling experience.
+EXPERIENCE
+- Managed weekly shift schedules for 14 retail associates.
+- Responsible for store opening and closing checklists.
+EDUCATION
+Associate Degree in Business","Cloud DevOps Architect
+Required:
+- Terraform, Kubernetes, AWS, CI/CD, Linux, Prometheus, Grafana, Python, Go.
+- Experience designing distributed systems and zero-downtime deployments.",8.5,Discard

@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1458 >>
+stream
+BT
+/F1 10.5 Tf
+50 750 Td
+13.5 TL
+(JANE DOE) Tj
+T* (jane.doe@example.com | \(415\) 555-0192 | San Francisco, CA | github.com/janedoe) Tj
+T* () Tj
+T* (SUMMARY) Tj
+T* (Senior Backend Engineer with 5+ years of experience building scalable Python microservices,) Tj
+T* (REST APIs, and distributed data pipelines on AWS.) Tj
+T* () Tj
+T* (SKILLS) Tj
+T* (Python, FastAPI, Flask, PostgreSQL, Redis, Docker, Kubernetes, AWS, CI/CD, Git, Pytest, REST API) Tj
+T* () Tj
+T* (EXPERIENCE) Tj
+T* (Senior Backend Engineer - CloudScale Inc. \(2022 - Present\)) Tj
+T* (- Architected Python and FastAPI microservices handling 45,000 requests per minute with 99.95% uptime.) Tj
+T* (- Reduced PostgreSQL query latency by 42% using query optimization and Redis caching.) Tj
+T* (- Automated CI/CD deployment pipelines using Docker and Kubernetes on AWS, cutting release time by 60%.) Tj
+T* (- Mentored 4 junior engineers and instituted Pytest integration testing across 12 services.) Tj
+T* () Tj
+T* (Backend Developer - DataFlow Labs \(2020 - 2022\)) Tj
+T* (- Built Flask REST APIs and ETL workflows processing 2 TB of daily event logs with 3x throughput.) Tj
+T* (- Improved API response times by 35% through asynchronous task queues and profiling.) Tj
+T* () Tj
+T* (PROJECTS) Tj
+T* (- Fuzzy ATS Optimizer: Engineered an explainable NLP + Mamdani fuzzy logic resume scorer in Python.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (B.S. in Computer Science, State University \(2016 - 2020\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001751 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1821
+%%EOF
